@@ -188,13 +188,13 @@ if __name__ == '__main__':
 **OUTPUT SCREENSHOT:**
 
 Serial Execution of the Program: 
-https://drive.google.com/open?id=1DRiwP_tX8yCN6UHHVeDv0gajpvNI2upQ
+https://drive.google.com/file/d/1DRiwP_tX8yCN6UHHVeDv0gajpvNI2upQ/view?usp=sharing
  
 Initialization of Hadoop: 
-https://drive.google.com/open?id=1Wuf3aL1mRF492L0n22TF8SvRVifDRAfI
+https://drive.google.com/file/d/1Wuf3aL1mRF492L0n22TF8SvRVifDRAfI/view?usp=sharing
 
- Execution of parallel code inside Hadoop framework: 
-https://drive.google.com/open?id=1QYWbzrvbqZyRhxSwtlRozmguL3EqEUAT)
+Execution of parallel code inside Hadoop framework: 
+https://drive.google.com/file/d/1QYWbzrvbqZyRhxSwtlRozmguL3EqEUAT/view?usp=sharing
  
 
 **4. Conclusion and Future Work**
