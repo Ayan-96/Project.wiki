@@ -107,6 +107,7 @@ vii.	SSH server
 **3.Code and Output Screenshot**
 
 SERIAL CODE:
+```
 
 import pandas as pd
 import numpy as np
@@ -133,7 +134,7 @@ t = gradient_descent(X,y,theta,alpha, iterations)
 time2=time.time()-time1
 print("Time taken in serial implementation: ",time2*1000," ms")
 print(t)
-
+```
 
 Parallel Code:
 import pandas as pd
