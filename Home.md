@@ -137,6 +137,8 @@ print(t)
 ```
 
 Parallel Code:
+
+```
 import pandas as pd
 import numpy as np
 import time
@@ -178,6 +180,7 @@ if __name__ == '__main__':
 	print("Time taken in parallel implementation: ",time3*1000," ms")
 	print(t)
 
+```
 
 **OUTPUT SCREENSHOT:**
 
@@ -188,7 +191,7 @@ Initialization of Hadoop:
 https://drive.google.com/open?id=1Wuf3aL1mRF492L0n22TF8SvRVifDRAfI
 
  Execution of parallel code inside Hadoop framework: 
-![](https://drive.google.com/open?id=1QYWbzrvbqZyRhxSwtlRozmguL3EqEUAT)
+https://drive.google.com/open?id=1QYWbzrvbqZyRhxSwtlRozmguL3EqEUAT)
  
 
 **4. Conclusion and Future Work**
