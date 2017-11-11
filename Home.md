@@ -90,8 +90,10 @@ o	Reduce stage : This stage is the combination of the Shuffle stage and the Redu
  
 2.2 Challenges:
 There are two major challenges in this project. The first being bringing parallelization at the processor level that is using multiple cores of the processor. This may enable full utilization of a single core of a machine. Second, one is setting up of Hadoop cluster. It is a highly technical task as there is no GUI based tool for the installation of Hadoop on ubnutu. Building packages to defining directory, setting up of the environment variables and finally, configuring the XML files. Lastly, creation of a mapper and reducer task in Hadoop for our python program.
+
 2.3 Hardware Requirements:
 We need at least two systems running on the Ubuntu 14.04 or later, having at least 8 GB of RAM and i5 processor. This should also have Ethernet port or WiFi card, although Ethernet port is more preferred.
+
 2.4 Software Requirements:
 For the development and deployment of the web site, the software that were used are:
 i.	Python3
@@ -132,8 +134,8 @@ time2=time.time()-time1
 print("Time taken in serial implementation: ",time2*1000," ms")
 print(t)
 
-Parallel Code:
 
+Parallel Code:
 import pandas as pd
 import numpy as np
 import time
@@ -174,6 +176,7 @@ if __name__ == '__main__':
 	time3=time.time()-time1
 	print("Time taken in parallel implementation: ",time3*1000," ms")
 	print(t)
+
 
 **OUTPUT SCREENSHOT:**
 
